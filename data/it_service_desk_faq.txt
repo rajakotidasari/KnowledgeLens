@@ -1,0 +1,40 @@
+Altora Dynamics - IT Service Desk FAQ
+SYNTHETIC DOCUMENT: Altora Dynamics is a fictional company. This FAQ was written to demonstrate enterprise document search.
+
+1 Accounts and Sign-In
+
+1.1 I forgot my password. How do I reset it?
+Open the self-service password portal from any browser, enter your Altora email address, and confirm your identity with your registered authenticator app. You can then choose a new password of at least 14 characters. If you no longer have access to your authenticator app, contact the service desk for a video identity check. After resetting, update the password on your phone's mail app and any saved network drives, otherwise old saved passwords can lock your account again.
+
+1.2 Why does my account keep locking?
+The most common cause is a device or app that still uses your old password after you changed it, such as a phone mail client, a tablet, or a saved Wi-Fi profile. Each failed attempt counts towards the lockout limit. Sign out of email on all your devices and sign in again with the new password. The service desk can look up which device is sending the failed attempts if the problem continues.
+
+1.3 I am not getting sign-in approval prompts on my phone
+Make sure notifications are enabled for the authenticator app and that the phone has an internet connection. If you have recently changed phones, the app must be registered again through the self-service portal. As a temporary measure you can use your hardware security key if you have one.
+
+2 Laptops and Software
+
+2.1 How do I install new software?
+Open the Software Center on your laptop and choose from the catalog of approved applications. Installation does not require administrator rights. If the software you need is not in the catalog, submit a software request in the IT portal with the name of the product and the business reason. Requests are reviewed by Workplace IT and, if the software will process company data, by the Security Office.
+
+2.2 My laptop is very slow
+Restart the laptop first; many problems disappear after a restart, and pending updates are installed. Check that you have at least 15 percent free disk space and close browser tabs you are not using. If the laptop is still slow, run the health check from the Software Center and attach the report to a ticket.
+
+2.3 Can I get a second monitor or a different keyboard?
+Yes. Standard accessories such as monitors, docking stations, keyboards, mice, and headsets can be ordered through the IT portal accessories catalog and are delivered to the office or your home address within five business days.
+
+3 Network and Connectivity
+
+3.1 The office Wi-Fi says connected but nothing loads
+Forget the network on your laptop and reconnect using your Altora account. If several colleagues have the same problem, report it to the service desk as it may indicate a wider network fault. Guests must use the separate guest network, not the staff network.
+
+3.2 Do I need the VPN to use internal applications?
+Usually not. Most internal applications are reached through the zero-trust access proxy by signing in with your Altora account from a managed laptop. The VPN is only needed for a small number of legacy systems and for network administrators.
+
+3.3 Printing
+Office printers use secure release printing. Send your document to the "Altora-Print" queue and release it at any printer by tapping your badge. Uncollected print jobs are deleted after 24 hours.
+
+4 Getting Help
+
+4.1 Service desk hours
+The service desk is available from 07:00 to 19:00 local time on business days through the IT portal, chat, or phone. Outside those hours, the after-hours phone line handles only issues that block work on a production incident. Security issues such as a lost laptop or a suspicious email should always be reported immediately through the security hotline, at any time of day.
